@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicación moderna de lista de tareas con funcionalidad completa">
+    <title>To-Do List | Organiza tus tareas</title>
+    
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Contenedor principal de la aplicación -->
+    <main class="app-container">
+        
+        <!-- Encabezado de la aplicación -->
+        <header class="app-header">
+            <h1 class="app-title">📝 Mi Lista de Tareas</h1>
+            <p class="app-subtitle">Organiza tu día de manera simple y efectiva</p>
+        </header>
+
+        <!-- Sección para añadir nuevas tareas -->
+        <section class="task-input-section">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    class="task-input" 
+                    placeholder="¿Qué necesitas hacer hoy?"
+                    maxlength="150"
+                    aria-label="Escribe una nueva tarea"
+                >
+                <button 
+                    id="addTaskBtn" 
+                    class="add-btn"
+                    aria-label="Añadir nueva tarea"
+                >
+                    <span class="btn-icon">+</span>
+                    <span class="btn-text">Añadir</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Sección de estadísticas de tareas -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-label">Total</span>
+                    <span id="totalTasks" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Pendientes</span>
+                    <span id="pendingTasks" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Completadas</span>
+                    <span id="completedTasks" class="stat-value">0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección principal donde se muestran las tareas -->
+        <section class="tasks-section">
+            <!-- Contenedor dinámico de la lista de tareas -->
+            <ul id="taskList" class="task-list">
+                <!-- Las tareas se renderizarán aquí dinámicamente con JavaScript -->
+            </ul>
+
+            <!-- Mensaje cuando no hay tareas -->
+            <div id="emptyState" class="empty-state">
+                <div class="empty-icon">✨</div>
+                <p class="empty-text">No tienes tareas pendientes</p>
+                <p class="empty-subtext">¡Añade tu primera tarea para comenzar!</p>
+            </div>
+        </section>
+
+        <!-- Botón para limpiar tareas completadas -->
+        <section class="actions-section">
+            <button 
+                id="clearCompletedBtn" 
+                class="clear-btn"
+                aria-label="Eliminar todas las tareas completadas"
+            >
+                🗑️ Limpiar completadas
+            </button>
+        </section>
+
+    </main>
+
+    <!-- Footer de la aplicación -->
+    <footer class="app-footer">
+        <p>&copy; 2025 To-Do List App | Hecho con ❤️</p>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
